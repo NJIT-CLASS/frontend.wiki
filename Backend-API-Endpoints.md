@@ -1,6 +1,6 @@
 ## Get a information about a user
 
-Endpoint: `/api/generalUser/:userId`
+Endpoint: `/generalUser/:userId`
 
 Method: `GET`
 
@@ -23,7 +23,7 @@ Example Response:
 
 ## Get a userID for an email and password (login)
 
-Endpoint: `/api/login`
+Endpoint: `/login`
 
 Method: `POST`
 
@@ -55,7 +55,7 @@ Example Response:
 
 ## Change a user's password
 
-Endpoint: `/api/update/password`
+Endpoint: `/update/password`
 
 Method: `PUT`
 
@@ -79,7 +79,7 @@ Response:
 
 ## Change a user's email
 
-Endpoint: `/api/update/email`
+Endpoint: `/update/email`
 
 Method: `PUT`
 
@@ -109,7 +109,7 @@ Example Response:
 
 ## Change a user's name
 
-Endpoint: `/api/update/name`
+Endpoint: `/update/name`
 
 Method: `PUT`
 
