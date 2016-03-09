@@ -144,3 +144,27 @@ Example Response:
   }
 }
 ```
+
+
+## Create a semester
+
+Endpoint: `/CreateSemester`
+
+Method: `POST`
+
+Body Fields:
+- `semesterName`
+- `startDate`
+- `endDate`
+
+Example Body:
+```
+add an example here
+```
+
+Example Response:
+```
+{
+  "SemesterID": 1
+}
+```
