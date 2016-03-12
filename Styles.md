@@ -9,13 +9,20 @@
 </div>
 ```
 
-if you want the default value to be false then put a `false` class on the toggle-switch otherwise put a `true` class on it.
+If you want the default value to be false then put a `false` class on the toggle-switch otherwise put a `true` class on it.
 
-if you want text in the toggle then you can add true and false text:
+If you want text in the toggle then you can add true and false text:
 ```html
 <div class="toggle-switch true">
     <div class="bubble"></div>
     <div class="text-true">Yes</div>
     <div class="text-false">No</div>
 </div>
+```
+
+If you put text in the toggle then you will probably want to change the width of the toggle. In the current page's style sheet put a rule like this with the width you want:
+```css
+.toggle-switch {
+     width: 75px
+}
 ```
