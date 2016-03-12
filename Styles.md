@@ -9,6 +9,8 @@
 </div>
 ```
 
+if you want the default value to be false then put a `false` class on the toggle-switch otherwise put a `true` class on it.
+
 if you want text in the toggle then you can add true and false text:
 ```html
 <div class="toggle-switch true">
