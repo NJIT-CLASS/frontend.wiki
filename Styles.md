@@ -26,3 +26,5 @@ If you put text in the toggle then you will probably want to change the width of
      width: 75px;
 }
 ```
+
+When you want to access it's value the you can just access the `data-value` attribute of the element (it is `true` or `false`).
