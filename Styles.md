@@ -23,6 +23,6 @@ If you want text in the toggle then you can add true and false text:
 If you put text in the toggle then you will probably want to change the width of the toggle. In the current page's style sheet put a rule like this with the width you want:
 ```css
 .toggle-switch {
-     width: 75px
+     width: 75px;
 }
 ```
