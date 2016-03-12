@@ -1,5 +1,6 @@
 ###Toggle Switch
-![toggle](http://s16.postimg.org/rsfazrg9t/Screen_Shot_2016_03_12_at_5_58_19_PM.png?noCache=1457823560)
+![toggle on](http://s16.postimg.org/rsfazrg9t/Screen_Shot_2016_03_12_at_5_58_19_PM.png?noCache=1457823560)
+![toggle off](http://s22.postimg.org/gyn60wt8d/Screen_Shot_2016_03_12_at_6_01_29_PM.png)
 
 ####html:
 ```html
