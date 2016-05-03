@@ -31,3 +31,5 @@ exports.get = (req, res) => {
 ```
 
 3. Add the route name to the routes list in `server/routes/routes.js` in the `pages` list.
+
+There is a convenience command that you can run that will automatically generate all of this. You can use it by running `npm run create-route`.
