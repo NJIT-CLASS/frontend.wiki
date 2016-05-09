@@ -1,0 +1,4 @@
+1. Clone the (Frontend Production Build)[https://github.com/NJIT-CLASS/frontend-production-build] repo into a folder on your computer. (only do this if you do not have the production build on your computer yet).
+2. Run `gulp build-production --location loc` where `loc` is a path to the Frontend Production Build directory (where you just cloned it) i.e. if you cloned Frontend Production Build to `~/capstone` then run `gulp build-production --location ~/capstone/frontend-production-build`. You will be prompted for the fallback settings for the production environment (AFS probably).
+3. Go to your `frontend-production-build` directory and `git add -A`, `git commit -m 'build $num'`, and `git push origin master`
+3. Log in to AFS and run this `cd /afs/cad/research/ccs/bieber/js/frontend-production-build/`, `git pull`, `module load node.js` and run `nohup node server/server.js &`.
