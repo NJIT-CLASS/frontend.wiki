@@ -1,6 +1,7 @@
 ## Need Fixing
 * Changing password broken - API endpoint does not work the same anymore
 * Course sections not being fully created now - API endpoint does not work the same anymore
+* Translate SQL to Sequelize calls in backend
 
 ## Need Building
 * The assignment editor needs to be made flexible for multiple workflows, task types, and sub tasks
